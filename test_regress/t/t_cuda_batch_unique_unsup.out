@@ -1,0 +1,11 @@
+%Warning-CASEINCOMPLETE: t/t_cuda_batch_unique_unsup.v:16:12: Case values incompletely covered (example pattern 0x2)
+   16 |     unique case (cyc[1:0])
+      |            ^~~~
+                         ... For warning description see https://verilator.org/warn/CASEINCOMPLETE?v=latest
+                         ... Use "/* verilator lint_off CASEINCOMPLETE */" and lint_on around source to disable this message.
+%Error-UNSUPPORTED: Unsupported: GPU-resident mode: '_eval_nba': raw C: vlSymsp->_vm_contextp__->assertOn()
+                    ... For error description see https://verilator.org/warn/UNSUPPORTED?v=latest
+%Error-UNSUPPORTED: t/t_cuda_batch_unique_unsup.v:16:12: Unsupported: GPU-resident mode: '_nba_sequent__TOP__0': raw C: vlSymsp->_vm_contextp__->assertOn()
+   16 |     unique case (cyc[1:0])
+      |            ^~~~
+%Error: Exiting due to
